@@ -1,19 +1,31 @@
-# 🛠️ Initiation à la Cybersécurité et aux Réseaux (BTS)
+# 🔐 Python Network Port Scanner
 
-Ce projet est une **preuve de concept (PoC)** réalisée dans le cadre de mon auto-formation pour préparer mon intégration en **BTS Production - Cybersécurité, Informatique et Réseaux**.
+Ce projet représente ma première application concrète en cybersécurité, réalisée dans le cadre de mon auto-formation en réseaux et en programmation Python.
 
-## 🎯 Objectifs du projet :
-- Comprendre le fonctionnement des sockets en **Python**.
-- Apprendre les bases du protocole **TCP/IP**.
-- Identifier les services actifs sur une machine (Ports ouverts/fermés).
+## 🎯 Objectif
 
-## 🚀 Fonctionnement :
-Le script tente d'établir une connexion TCP avec une liste de ports standards (HTTP, HTTPS, FTP, etc.) sur l'adresse locale (`127.0.0.1`). 
+L’objectif de ce projet est de comprendre :
+- Le fonctionnement des connexions réseau (TCP)
+- Le rôle des ports dans la communication
+- Les bases du scan de ports utilisé en cybersécurité (phase de reconnaissance)
 
-## 🧠 Compétences acquises :
-* **Réseaux :** Notions d'adressage IP et de ports de communication.
-* **Programmation :** Utilisation de structures de contrôle et de bibliothèques système.
-* **Sécurité :** Compréhension de la phase de reconnaissance (Scanning).
+## ⚙️ Fonctionnalités
 
----
-*Candidat Parcoursup 2026*
+- Scan d’une adresse IP cible
+- Choix d’une plage de ports
+- Scan multi-thread (plus rapide)
+- Affichage des ports ouverts
+
+## 🛠️ Technologies utilisées
+
+- Python
+- socket (programmation réseau)
+- argparse (gestion des arguments)
+- threading (optimisation des performances)
+
+## ▶️ Utilisation
+
+Exécutez le script avec les paramètres suivants :
+
+```bash
+python port_scanner.py --target 127.0.0.1 --ports 20-100
